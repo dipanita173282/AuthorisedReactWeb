@@ -1,0 +1,404 @@
+.App {
+  height: 100% !important;
+  width: auto !important;
+  text-align: center;
+}
+
+.App-logo {
+  height: 40vmin;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-float infinite 3s ease-in-out;
+  }
+}
+
+.App-header {
+  /* height: 100vh !important; */
+  /* width: 100% !important; */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  /* justify-content: center; */
+}
+
+.App-link {
+  color: rgb(112, 76, 182);
+}
+
+@keyframes App-logo-float {
+  0% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(10px);
+  }
+
+  100% {
+    transform: translateY(0px);
+  }
+}
+
+.fullWidth {
+  width: 100% !important;
+}
+
+.labelStyle {
+  font-size: 13px !important;
+  font-weight: 500 !important;
+}
+
+.MuiFormHelperText-root {
+  font-size: 12px !important;
+}
+
+/* scroll css */
+::-webkit-scrollbar {
+  border-radius: 6px;
+  width: 6px;
+  height: 6px;
+  background-color: transparent !important;
+}
+
+::-webkit-scrollbar-thumb {
+  border-radius: 6px;
+  background-color: #999;
+}
+
+.MuiDataGrid-virtualScroller::-webkit-scrollbar {
+  border-radius: 6px;
+  width: 6px;
+  height: 6px;
+  background-color: transparent !important;
+}
+
+.MuiDataGrid-virtualScroller::-webkit-scrollbar-thumb {
+  border-radius: 6px;
+  background-color: #999;
+}
+
+.btnClass {
+  font-size: 12px !important;
+  text-transform: capitalize !important;
+  padding: 6px 16px !important;
+}
+
+.alertBtnCustomized {
+  text-transform: capitalize !important;
+  border-radius: 20px !important;
+  background: linear-gradient(90deg, #4885a3, #025091);
+  font-size: 12px !important;
+  color: #fff !important;
+}
+
+.otSpecialBtn {
+  text-transform: capitalize !important;
+  padding: 6px 16px !important;
+  border-radius: 20px !important;
+  background: linear-gradient(90deg, #4885a3, #025091);
+}
+
+.otSpecialPrintBtn {
+  text-transform: capitalize !important;
+  padding: 5px 16px !important;
+}
+
+.otSpecialPrintBtn .MuiTypography-root,
+.otSpecialBtn .MuiTypography-root {
+  font-size: 16px !important;
+  color: #fff !important;
+}
+
+.btnClass:active,
+.otSpecialBtn:active,
+.otSpecialPrintBtn:active,
+.alertBtnCustomized:active {
+  transform: scale(0.98) !important;
+}
+
+.MuiButton-root.Mui-disabled {
+  color: rgba(0, 0, 0, 0.56) !important;
+  background: rgba(0, 0, 0, 0.26) !important;
+}
+
+.MuiButton-root.Mui-disabled .MuiTypography-root {
+  color: rgba(0, 0, 0, 0.56) !important;
+}
+
+.iconBtnStyle {
+  padding: 0px !important;
+}
+
+.iconBtnStyle .MuiSvgIcon-root {
+  font-size: 2.3rem !important;
+}
+
+.MuiSvgIcon-root {
+  font-size: 1.8rem !important;
+}
+
+.MuiPickersCalendarHeader-label,
+.MuiDayPicker-weekDayLabel,
+.MuiPickersDay-root {
+  font-size: 12px !important;
+}
+
+/* .MuiPickerStaticWrapper-content {
+  min-width: auto;
+  width: auto;
+  border-radius: 10px;
+}
+
+.PrivatePickersSlideTransition-root {
+  min-height: 160px !important;
+  min-width: 220px !important;
+}
+
+.MuiDateRangePickerDay-dayOutsideRangeInterval,
+.MuiDateRangePickerDay-day,
+.MuiDateRangePickerDay-day .Mui-selected {
+  height: 25px !important;
+  width: 25px !important;
+} 
+
+.MuiDayPicker-weekDayLabel,
+.MuiPickersDay-root {
+  font-size: 12px !important;
+  height: 27px !important;
+  width: 27px !important;
+}
+
+.MuiPickersArrowSwitcher-root {
+  padding: 8px 8px 8px 8px !important;
+}
+
+.MuiCalendarPicker-root,
+.css-epd502 {
+  min-height: auto !important;
+  width: 250px !important;
+}
+
+.MuiDayPicker-monthContainer {
+  padding-bottom: 10px !important;
+}
+
+.MuiYearPicker-root {
+  max-height: 200px !important;
+}
+
+.PrivatePickersYear-yearButton {
+  height: 30px !important;
+  margin: 0 !important;
+} */
+
+.MuiDataGrid-root {
+  border: 1px solid rgba(0, 0, 0, 0.23) !important;
+}
+
+.MuiDataGrid-columnHeaderTitle {
+  font-weight: 500 !important;
+  font-size: 13px !important;
+}
+
+.messagePopupClass .MuiDialogTitle-root {
+  padding: 4px 16px !important;
+  background-color: #62a3c4 !important;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3) !important;
+  color: #fff !important;
+}
+
+.messagePopupClass .MuiDialogContent-root {
+  padding: 8px 24px !important;
+}
+
+.messagePopupClass .MuiDialogTitle-root p {
+  font-size: 16px !important;
+  font-weight: 500 !important;
+}
+
+.messagePopupClass .MuiSvgIcon-root {
+  font-size: 1.9rem !important;
+}
+
+.messagePopupClass p {
+  font-size: 14px !important;
+}
+
+.messagePopupClass .MuiDialogActions-root {
+  justify-content: center !important;
+}
+
+.MuiDialogActions-root {
+  padding: 8px 24px !important;
+}
+
+.crossIcon .MuiIconButton-root {
+  padding: 0 !important;
+}
+
+input[type=number]::-webkit-inner-spin-button,
+input[type=number]::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.MuiSelect-select {
+  text-align: left !important;
+}
+
+.MuiMenuItem-root {
+  padding-top: 4px !important;
+  padding-bottom: 4px !important;
+}
+
+.MuiDataGrid-columnHeaders {
+  background-color: #1976d252 !important;
+}
+
+/* .MuiDataGrid-cell--editing .MuiOutlinedInput-notchedOutline {
+  border-width: 0 !important;
+} */
+
+.MuiDataGrid-cell--editing input {
+  color: blue !important;
+  text-align: left !important;
+  /* padding: 0px 9px !important; */
+  font-size: 12px !important;
+}
+
+.MuiDataGrid-cell--editing:focus-within {
+  outline: unset !important;
+}
+
+.editableGridComponents .MuiOutlinedInput-root,
+.editableGridComponents .MuiOutlinedInput-root input {
+  padding-top: 2.5px !important;
+  padding-bottom: 2.5px !important;
+  padding-left: 4px !important;
+  border-radius: 0px !important;
+}
+
+.editableGridComponents .MuiOutlinedInput-root.Mui-focused .MuiOutlinedInput-notchedOutline {
+  border-width: 1px !important;
+}
+
+.MuiAutocomplete-root .editableGridComponents .MuiOutlinedInput-root {
+  padding-right: 48px !important;
+}
+
+.editableGridComponents .MuiAutocomplete-endAdornment {
+  right: 2px !important;
+}
+
+.editableGridComponents .MuiInputAdornment-root {
+  margin: 0px !important;
+}
+
+.editableGridComponents .MuiIconButton-root {
+  padding: 4px !important;
+}
+
+.editableGridComponents .MuiSvgIcon-root {
+  font-size: 1.4rem !important;
+}
+
+.editableGridComponents input::placeholder {
+  opacity: 0.5 !important;
+}
+
+.MuiButton-startIcon .MuiSvgIcon-root,
+.MuiButton-endIcon .MuiSvgIcon-root {
+  font-size: 16px !important;
+}
+
+.unAuthorized {
+  position: fixed;
+  top: 40% !important;
+  left: 40% !important;
+  font-size: 40px;
+}
+
+.iconBtnClass {
+  min-width: 40px !important;
+  padding: 8.5px !important;
+}
+
+.iconBtnClass .MuiButton-icon {
+  margin: 0 !important;
+}
+
+.redAsterisk {
+  color: red !important;
+}
+
+.logoutIcon {
+  padding: 4px !important;
+  color: white !important;
+  background-color: #1976d2 !important;
+}
+
+.printPreview {
+  display: none !important;
+}
+
+.denyIcon {
+  color: red !important;
+}
+
+.disableRow {
+  background-color: rgba(0, 0, 0, 0.15) !important;
+}
+
+.popupIcon {
+  height: 20px !important;
+  width: 20px !important;
+}
+
+@media print {
+
+  /* * {
+    font-family: 'Times New Roman', Times, serif !important;
+  } */
+
+  body {
+    width: 100% !important;
+    font-family: Arial, Helvetica, sans-serif !important;
+  }
+
+  .printPreview {
+    display: block !important;
+  }
+
+  .invisibleWhilePrint {
+    display: none !important;
+  }
+
+  /* table {
+    page-break-after: auto !important;
+    page-break-inside: auto !important;
+  }
+
+  tr {
+    page-break-inside: auto !important;
+    page-break-after: auto !important;
+  }
+
+  td {
+    page-break-inside: auto !important;
+    page-break-after: auto !important;
+  }
+
+  thead {
+    display: table-header-group !important;
+    clear: both;
+  } */
+
+  /* @page {
+    margin: 30px !important;
+    padding: 5px !important;
+    overflow: visible !important;
+  } */
+}

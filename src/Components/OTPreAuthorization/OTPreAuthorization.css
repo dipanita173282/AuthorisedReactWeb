@@ -1,0 +1,33 @@
+* {
+    font-family: 'Poppins', sans-serif !important;
+    font-size: 12px;
+}
+
+.preAuthorizationSearchSectionFieldset {
+    padding: 8px !important;
+    border: 1px solid #999;
+    border-radius: 5px !important;
+    margin: 0 !important;
+}
+
+.headerLblStyle {
+    font-size: 25px !important;
+    font-weight: 600 !important;
+}
+
+.descriptionLblStyle,
+.gridCaptionStyle {
+    font-size: 17px !important;
+}
+
+.preAuthDataGridBox {
+    min-height: 150px;
+    height: calc(100vh - 454px);
+}
+
+.gridAddEditMsgStyle {
+    font-size: 14px !important;
+    color: red !important;
+    font-weight: 500 !important;
+    font-style: italic !important;
+}

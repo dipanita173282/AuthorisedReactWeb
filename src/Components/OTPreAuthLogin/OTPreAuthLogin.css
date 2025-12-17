@@ -1,0 +1,128 @@
+.loginPageContainer {
+    box-sizing: border-box;
+    min-height: 100dvh;
+    min-height: 100vh;
+}
+
+.loginPageLayout {
+    max-width: 30rem !important;
+}
+
+.loginIcon {
+    height: 50px !important;
+    width: 50px !important;
+}
+
+.loginHeaderLbl {
+    font-size: 20px !important;
+    font-weight: 600 !important;
+}
+
+.loginLbl {
+    font-size: 16px !important;
+    font-weight: 600 !important;
+    text-align: left !important;
+}
+
+.loginDescLbl {
+    font-size: 14px !important;
+    text-align: left !important;
+    color: #858585 !important;
+}
+
+.loginBtnClass {
+    font-size: 16px !important;
+    text-transform: capitalize !important;
+    padding: 6px 16px !important;
+    border-radius: 20px !important;
+}
+
+.loginBtnOutlinedClass {
+    font-size: 16px !important;
+    text-transform: capitalize !important;
+    padding: 5px 16px !important;
+    border-radius: 20px !important;
+}
+
+.loginBtnOutlinedClass p,
+.loginBtnClass p {
+    font-size: 14px !important;
+}
+
+.loginBtnClass:active,
+.loginBtnOutlinedClass:active {
+    transform: scale(0.98) !important;
+}
+
+.loginFields .MuiInputBase-adornedStart {
+    padding-left: 8px !important;
+}
+
+.loginFields .MuiFormHelperText-root {
+    color: red !important;
+}
+
+.MuiButton-root.Mui-disabled.buttonlookLikeLink {
+    background: none !important;
+}
+
+.buttonlookLikeLink {
+    background: none !important;
+    border: none;
+    padding: 0 !important;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #1976d2 !important;
+    text-decoration: underline !important;
+    cursor: pointer;
+    text-transform: capitalize !important;
+    font-size: 13px !important;
+}
+
+.NewRgisterPopupLayout .MuiDialog-paperWidthSm {
+    max-width: 95% !important;
+    width: 95%;
+    height: 95%;
+}
+
+.NewRgisterPopupLayout .MuiDialogTitle-root {
+    margin: 0 !important;
+    padding: 0px 10px 0px 15px !important;
+}
+
+.NewRgisterPopupLayout .MuiDialogActions-root {
+    justify-content: center !important;
+    padding: 10px !important;
+}
+
+.dialogTitleClassForPopupCustomized {
+    background-color: #1976d28a !important;
+    box-shadow: 1px 3px 2px 0px rgba(0, 0, 0, 0.2), 0px 4px 3px 2px rgba(0, 0, 0, 0.14), 0px 4px 12px 0px rgba(0, 0, 0, 0.12);
+}
+
+.popupIcon {
+    width: 25px !important;
+    height: 25px !important;
+    display: block;
+}
+
+.commonPopupHeaderTextClass {
+    color: #000 !important;
+    font-size: 17px !important;
+    padding-left: 8px;
+}
+
+.containerUserRegn {
+    position: relative;
+    overflow: hidden;
+}
+
+.responsive-iframeNewRegn {
+    position: absolute;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    right: 0;
+    width: 100%;
+    height: 100%;
+    border: none;
+}
